@@ -1,0 +1,1 @@
+1. isPremiun deberia ser un tipo de dato booleano, no string
