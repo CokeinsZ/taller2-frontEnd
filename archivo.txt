@@ -1,1 +1,3 @@
 1. isPremiun deberia ser un tipo de dato booleano, no string
+2.1 Se está haciendo un llamado POST cuando deberia ser un llamado GET
+2.2 Salta un error, no se puede acceder a los miembros de un null
