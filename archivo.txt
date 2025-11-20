@@ -11,4 +11,4 @@ B.
 4. Se utiliza Zod y se especifican las validaciones en los schemas
 5. Se usa para que zod realice las validaciones
 6. Se puede utilizar contextos o middleware
-7. Son los High Order Components como el archivo layout.tsx
+7. Son los High Order Components como el archivo layout.tsx que puede recibir comoponentes children y mostrarlos
