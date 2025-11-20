@@ -3,3 +3,12 @@
 2.2 Salta un error, no se puede acceder a los miembros de un null
 3.1 No se está creando o importando un tipo de dato para product
 3.2 undefined no tiene map
+
+B.
+1. Sirve para especificar que ese componente se renderiza del lado del cliente
+2. Se puede usar para manejar contextos y proteccion de la ruta, tambien se puede usar para cargar componentes comunes en todas las subrutas
+3. Se crean nombrando la carpeta de la forma [identificador], de esta manera el identificador puede cambiar
+4. Se utiliza Zod y se especifican las validaciones en los schemas
+5. Se usa para que zod realice las validaciones
+6. Se puede utilizar contextos o middleware
+7. Son los High Order Components como el archivo layout.tsx
