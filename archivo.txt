@@ -1,3 +1,5 @@
 1. isPremiun deberia ser un tipo de dato booleano, no string
 2.1 Se está haciendo un llamado POST cuando deberia ser un llamado GET
 2.2 Salta un error, no se puede acceder a los miembros de un null
+3.1 No se está creando o importando un tipo de dato para product
+3.2 undefined no tiene map
